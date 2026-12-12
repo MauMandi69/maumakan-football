@@ -1440,8 +1440,8 @@ const makeCloudKey=s=>String(s||"").trim().toLowerCase().replace(/[.#$\[\]\/]/g,
 /* ADMIN / MODERATOR CREDENTIALS */
 const MOD_USN="GalangRommel";
 /* Sandi moderator TIDAK lagi tertulis di kode, hanya hash-nya. Ganti lewat Panel Admin > "Ganti Sandi Moderator". */
-const MOD_SALT="054775ebeee124e2";
-const MOD_HASH="33919349d0024a98a20c77d9123ef17d176b16b007316c86d46998711f4b81a4";
+const MOD_SALT="5968a0d07a2cfc2b";
+const MOD_HASH="5a7baadb1f93c6022cfad8545757aab6ba6401f8d2cf8261b0b6ebd49b674b83";
 async function checkModCreds(user,pw){
   const h=await sha256Hex("mmmod1:"+MOD_SALT+":"+String(user||"").trim().toLowerCase()+":"+String(pw||"").trim());
   return h===MOD_HASH;
